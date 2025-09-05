@@ -1,0 +1,26 @@
+{
+  "name": "ai-kids-learning",
+  "version": "1.0.0",
+  "description": "AI-powered personalized learning platform for kids",
+  "scripts": {
+    "install-all": "cd backend && npm install --legacy-peer-deps && cd ../frontend && npm install --legacy-peer-deps",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "mern",
+    "ai",
+    "kids",
+    "learning",
+    "brain.js",
+    "react",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
